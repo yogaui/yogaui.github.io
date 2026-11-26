@@ -1,0 +1,19 @@
+{
+  "name": "yogaui.github.io",
+  "private": true,
+  "type": "module",
+  "description": "Website and documentation for Yoga, the Go UI framework.",
+  "license": "MIT",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "dev": "node scripts/build.mjs --watch",
+    "sync-docs": "node scripts/sync-docs.mjs"
+  },
+  "devDependencies": {
+    "marked": "^18.0.0",
+    "shiki": "^4.0.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
