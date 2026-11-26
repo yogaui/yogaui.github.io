@@ -96,7 +96,7 @@ ${nav()}
       </div>
     </div>
     <div class="hero-shot">
-      <div class="window"><img src="/img/catalog-surfaces.png" alt="Yoga's component catalog in the yoga-dark theme: a sidebar of widget categories, cards, alerts, badges and links" width="1024" height="717" fetchpriority="high"></div>
+      <div class="window"><img src="/img/catalog-surfaces.png" alt="Yoga's component catalog in the yoga-dark theme: a sidebar of widget categories, borders, cards, alerts and badges" width="2560" height="1600" fetchpriority="high"></div>
     </div>
   </div>
 </section>
@@ -183,13 +183,13 @@ ${nav()}
         <div class="icon">${icon('search')}</div>
         <h3>Command palette &amp; shortcuts</h3>
         <p>Register commands with key chords, including two-chord sequences, and get a fuzzy palette for free.</p>
-        <div class="card-shot" style="aspect-ratio: 1024/717"><img src="/img/catalog-commands.png" alt="Yoga's command palette filtering commands" loading="lazy" width="1024" height="717"></div>
+        <div class="card-shot" style="aspect-ratio: 16/10"><img src="/img/catalog-commands.png" alt="Yoga's command palette listing recent files and commands" loading="lazy" width="2560" height="1600"></div>
       </div>
       <div class="card span-3 reveal">
         <div class="icon">${icon('sliders')}</div>
         <h3>Forms and dialogs</h3>
         <p>Settings rows with switches, selects, numbers and file pickers; info, danger and input dialogs; toasts; a pure-Go file dialog.</p>
-        <div class="card-shot" style="aspect-ratio: 1024/717"><img src="/img/catalog-form-rows.png" alt="Yoga's form rows: switches, selects and number fields with descriptions" loading="lazy" width="1024" height="717"></div>
+        <div class="card-shot" style="aspect-ratio: 16/10"><img src="/img/catalog-form-rows.png" alt="Yoga's form rows: a switch, a select, number and text fields, a file picker, a slider and a stepper" loading="lazy" width="2560" height="1600"></div>
       </div>
       <div class="card span-2 reveal">
         <div class="icon">${icon('sparkles')}</div>

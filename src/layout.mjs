@@ -66,8 +66,8 @@ export function head({ title, description = site.description, path = '/', type =
 <meta property="og:description" content="${esc(description)}">
 <meta property="og:url" content="${url}">
 <meta property="og:image" content="${site.url}/img/catalog-surfaces.png">
-<meta property="og:image:width" content="1024">
-<meta property="og:image:height" content="717">
+<meta property="og:image:width" content="2560">
+<meta property="og:image:height" content="1600">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="${site.url}/img/catalog-surfaces.png">
 <link rel="icon" type="image/svg+xml" href="/img/logo.svg">
